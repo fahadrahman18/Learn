@@ -31,6 +31,14 @@ Certifications and courses in test automation, API testing, programming and AI t
 |---|---|---|
 | Kiro Learning Path | AWS | [Download (ZIP)](Kiro%20Certificates.zip) |
 
+## Credly Badges
+ 
+| Badge | Source |
+|---|---|
+| AWS Partner: Kiro Learning Plan Assessment - Training Badge | Credly |
+| Reinvention with Agentic AI Learning Program | Credly |
+| DevOps Essentials | Credly |
+
 ## Aptitude
 
 | Course | Provider | Certificate |
