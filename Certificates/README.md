@@ -21,8 +21,8 @@ Certifications and courses in test automation, API testing, programming and AI t
 
 | Course | Provider | Certificate |
 |---|---|---|
-| Python | | [View](Python.pdf) |
-| Python 3 | | [View](Python_3.pdf) |
+| Python | Udemy | [View](Python.pdf) |
+| Python 3 | Udemy | [View](Python_3.pdf) |
 | Software Development Life Cycle (SDLC) | Udemy | [View](SDLC.pdf) |
 
 ## AI Tools
@@ -35,4 +35,4 @@ Certifications and courses in test automation, API testing, programming and AI t
 
 | Course | Provider | Certificate |
 |---|---|---|
-| Logical Reasoning | | [View](Logical_Reasoning.pdf) |
+| Logical Reasoning | Udemy | [View](Logical_Reasoning.pdf) |
