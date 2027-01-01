@@ -1,1 +1,31 @@
-Uploaded my certificates
+# Certifications and Training
+
+Certifications and courses in test automation, API testing, DevOps and AI.
+
+## Test Automation
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Automation Testing: Selenium WebDriver | TestLeaf Software Solutions | [View](certificates/selenium-webdriver-testleaf.pdf) |
+| Selenium with Java and Python | Udemy | [View](certificates/selenium-java-python.pdf) |
+
+## API Testing
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Postman API Testing | Udemy | [View](certificates/postman-api-testing.pdf) |
+| REST Assured API | Udemy | [View](certificates/rest-assured-api.pdf) |
+
+## SDLC and DevOps
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Software Development Life Cycle (SDLC) | Udemy | [View](certificates/sdlc.pdf) |
+| Introduction to DevOps | Coursera | [View](certificates/introduction-to-devops.pdf) |
+
+## AI
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Kiro learning path courses | AWS | [View](certificates/kiro-learning-path.pdf) |
+| Internal Agentic AI Workshop | Accenture | [View](certificates/agentic-ai-workshop.pdf) |
