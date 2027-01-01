@@ -1,31 +1,38 @@
-# Certifications and Training
+# Certifications
 
-Certifications and courses in test automation, API testing, DevOps and AI.
+Certifications and courses in test automation, API testing, programming and AI tools.
 
 ## Test Automation
 
 | Course | Provider | Certificate |
 |---|---|---|
-| Automation Testing: Selenium WebDriver | TestLeaf Software Solutions | [View](certificates/selenium-webdriver-testleaf.pdf) |
-| Selenium with Java and Python | Udemy | [View](certificates/selenium-java-python.pdf) |
+| Selenium WebDriver | TestLeaf Software Solutions | [View](TestLeaf_Selenium.pdf) |
+| Selenium WebDriver with Java | Udemy | [View](Selenium_Webdriver_Java.pdf) |
+| Selenium with Python | Udemy | [View](Selenium_Python.pdf) |
 
 ## API Testing
 
 | Course | Provider | Certificate |
 |---|---|---|
-| Postman API Testing | Udemy | [View](certificates/postman-api-testing.pdf) |
-| REST Assured API | Udemy | [View](certificates/rest-assured-api.pdf) |
+| Postman API Testing | Udemy | [View](Postman_API%20Testing.pdf) |
+| REST Assured API | Udemy | [View](Rest%20Assured_Udemy%20certificate.pdf) |
 
-## SDLC and DevOps
-
-| Course | Provider | Certificate |
-|---|---|---|
-| Software Development Life Cycle (SDLC) | Udemy | [View](certificates/sdlc.pdf) |
-| Introduction to DevOps | Coursera | [View](certificates/introduction-to-devops.pdf) |
-
-## AI
+## Programming and Software Process
 
 | Course | Provider | Certificate |
 |---|---|---|
-| Kiro learning path courses | AWS | [View](certificates/kiro-learning-path.pdf) |
-| Internal Agentic AI Workshop | Accenture | [View](certificates/agentic-ai-workshop.pdf) |
+| Python | | [View](Python.pdf) |
+| Python 3 | | [View](Python_3.pdf) |
+| Software Development Life Cycle (SDLC) | Udemy | [View](SDLC.pdf) |
+
+## AI Tools
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Kiro Learning Path | AWS | [Download (ZIP)](Kiro%20Certificates.zip) |
+
+## Aptitude
+
+| Course | Provider | Certificate |
+|---|---|---|
+| Logical Reasoning | | [View](Logical_Reasoning.pdf) |
